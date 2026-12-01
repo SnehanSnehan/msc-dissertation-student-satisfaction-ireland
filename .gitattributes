@@ -1,0 +1,2 @@
+# Keep the R scripts' line endings exactly as committed.
+*.R -text
