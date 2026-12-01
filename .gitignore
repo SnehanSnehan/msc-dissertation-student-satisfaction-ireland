@@ -1,0 +1,8 @@
+# The survey data is licensed from ISSDA and must not be committed.
+data/
+*.sav
+*.csv
+
+# Saved R objects and workspaces
+*.rds
+*.RData
